@@ -1,8 +1,8 @@
-/* LANIA — shared script for all pages.
+/* MNS — shared script for all pages.
    Each init function runs only if its page's elements exist. */
 
 var ORDERS_CSV_URL =
-  'https://docs.google.com/spreadsheets/d/e/2PACX-1vSn4eD8g0bwSMTYE-h1wQu7K4dHnT3_iFjLewOFdvYWfu-cFA8zKgTU3NOaKyjhmOYxF5E8H8vMOpVQ/pub?gid=0&single=true&output=csv';
+  'https://docs.google.com/spreadsheets/d/e/2PACX-1vRQ80tqUzDF30Z5sSnKyEgfzJAPM-zvwh98h3SzEp6x4wMn979-6b1LInzJmjBHTZg3ZzgW1YvXf05O/pub?gid=0&single=true&output=csv';
 
 var MOODS = [
   { key: 'all', label: 'ทั้งหมด' },
@@ -152,7 +152,7 @@ function initOrderPage() {
       note: document.getElementById('note').value.trim()
     };
 
-    fetch('https://script.google.com/macros/s/AKfycbx2AGdTh4m926sFUW9iMnzaRA3gt0teiDQqsv02NCFJab3mCP0_sJJi_jIrixdJbaC3cg/exec', {
+    fetch('https://script.google.com/macros/s/AKfycbx2JsY_I6jERr9WccdgWNzhUUNQtha5LbtNFq4vx4AoYeHeZTJEDDVv7tLDsA7190Uc5w/exec', {
       method: 'POST',
       body: JSON.stringify(payload)
     })
